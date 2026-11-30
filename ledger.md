@@ -1798,3 +1798,22 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
 - **Why now** The AE req posted the same day as the BDR req, so there is budget for two seats but no pipeline machine behind them yet, and CERPRO has been building since 2023 with real growth in headcount per the background.
 - **Opener sent** Sascha, you have the AE and BDR roles up at the same time, which usually means pipeline needs to exist before either of them lands. I build that infrastructure in roughly a week, the target list, enrichment and the outbound sequences for German manufacturers, so the AE spends their first month selling.
+
+## 2026-11-30
+
+### CERPRO — Senior Account Executive (m/w/d)
+- **Score** 13 · pre seed stage · 11-50 employees · headcount shrinking (-10% YoY) · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://cerpro.io · **Posting** https://jobs.techstars.com/companies/cerpro/jobs/100987970-senior-account-executive-m-w-d
+- **Contacted** Sascha Müller, CTO & Co-Founder — https://linkedin.com/in/saschamuller
+- **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
+- **Why now** They posted a Senior AE role today and it is their only GTM opening, so this is likely the first real sales hire at CERPRO; note that the background profile says headcount is up 150 percent YoY rather than shrinking, which makes it a growth hire rather than a backfill.
+- **Opener sent** Hi Sascha, saw CERPRO just put out the Senior Account Executive role and it looks like the first dedicated sales seat on the team. Before they start, I can build the outbound side in about a week, manufacturing account lists, enrichment on order processing signals, and sequences wired to your inbox so the AE has pipeline instead of a blank CRM.
+
+### Oper Credits — AI-Native Senior Account Executive - DACH
+- **Score** 13 · series a stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://opercredits.com · **Posting** https://jobs.techstars.com/companies/oper-credits-2/jobs/100978259-ai-native-senior-account-executive-dach
+- **Contacted** Geert Van Kerckhoven, CEO & Co-Founder — https://linkedin.com/in/geertvankerckhoven
+- **Contacted** Christine Hick, Head of Growth — https://linkedin.com/in/christinehick
+- **What they do** Oper creates world-class digital mortgage experiences.
+- **Why now** Oper is opening its first dedicated DACH sales seat today while already working with over 20 lenders in six countries, so there is an existing proof base but no German-market outbound engine behind the new AE.
+- **Opener sent** Hi Geert, saw the AI-Native Senior AE role for DACH go up and it reads like the first dedicated seat for that market. Given Herman is already live with 20 plus lenders, I could spend a week setting up a DACH lender target list, enrichment on origination and underwriting signals, and the outbound sequences so your new AE starts with live conversations rather than list building.
