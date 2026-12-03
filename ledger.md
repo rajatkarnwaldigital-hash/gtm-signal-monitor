@@ -1817,3 +1817,37 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **What they do** Oper creates world-class digital mortgage experiences.
 - **Why now** Oper is opening its first dedicated DACH sales seat today while already working with over 20 lenders in six countries, so there is an existing proof base but no German-market outbound engine behind the new AE.
 - **Opener sent** Hi Geert, saw the AI-Native Senior AE role for DACH go up and it reads like the first dedicated seat for that market. Given Herman is already live with 20 plus lenders, I could spend a week setting up a DACH lender target list, enrichment on origination and underwriting signals, and the outbound sequences so your new AE starts with live conversations rather than list building.
+
+## 2026-12-03
+
+### Westcott Multimedia — Head of Sales, Japan
+- **Score** 20 · seed stage · 1-10 employees · GTM leadership hire — owns the budget · only GTM role open — likely their first · posted 1d ago
+- **Site** https://westcottmultimedia.com · **Posting** https://jobs.techstars.com/companies/westcott-multimedia/jobs/101602784-head-of-sales-japan
+- **What they do** A signals based automated advertising platform that drives uplift on catalog content for creators and the companies that support them.
+- **Why now** Seed stage with $4.3M raised and a team under ten, and the only GTM role open is a Head of Sales for Japan posted yesterday, so whoever takes it will land with no pipeline system to inherit; note the attached background profile is Kristin Grant, a Toronto based media and tech entrepreneur currently advising Fave, which does not obviously map to the Tokyo role, so confirm the right contact before reaching out.
+- **Opener sent** Saw you just posted the Head of Sales, Japan role, which looks like the first GTM hire on the team. I build outbound and enrichment infrastructure in about a week, so the person starting has a working pipeline on day one instead of a blank CRM.
+
+### Moneiva — Growth Marketing Manager
+- **Score** 17 · seed stage · 1-10 employees · mid-level GTM hire · Techstars 2024 — recent cohort · posted 1d ago
+- **Site** https://moneiva.com · **Posting** https://jobs.techstars.com/companies/moneiva/jobs/101485250-growth-marketing-manager
+- **Contacted** Marina Brown, Founder and CEO — https://linkedin.com/in/marinadbrown
+- **What they do** Moneiva automates communication in Logistics and Supply Chain using AI-powered voice, email, and text agents. We reduce manual, repetitive tasks that cost teams time and money--every call costs $3.50, even when no one answers. Our deep logistics workflows drive 150%+ productivity gains and reduce communication costs by two-thirds.
+- **Why now** Techstars 2024 company growing headcount 40% year over year posted a Growth Marketing Manager role yesterday, and Marina's whole pitch is that logistics teams should stop throwing more people at problems software can solve, which is the same argument for building GTM systems before the hire lands.
+- **Opener sent** Marina, I saw the Growth Marketing Manager opening at Moneiva. Given your point about not throwing more people at work that software can handle, I could spend a week standing up the signal tracking and outbound sequences for freight brokers and shippers so your new hire inherits a running system rather than building one.
+
+### Moneiva — Business Development Representative
+- **Score** 15 · seed stage · 1-10 employees · Techstars 2024 — recent cohort · posted 1d ago
+- **Site** https://moneiva.com · **Posting** https://jobs.techstars.com/companies/moneiva/jobs/101485242-business-development-representative
+- **Contacted** Marina Brown, Founder and CEO — https://linkedin.com/in/marinadbrown
+- **What they do** Moneiva automates communication in Logistics and Supply Chain using AI-powered voice, email, and text agents. We reduce manual, repetitive tasks that cost teams time and money--every call costs $3.50, even when no one answers. Our deep logistics workflows drive 150%+ productivity gains and reduce communication costs by two-thirds.
+- **Why now** Second GTM role posted the same day as the growth marketing opening, so Marina is building a sales motion from zero right now, and a BDR at a 1-10 person Techstars 2024 company will need lists, enrichment and sequences that do not exist yet.
+- **Opener sent** Marina, you have both a BDR and a Growth Marketing Manager open at Moneiva right now, which usually means someone is about to spend their first month building lists by hand. I do one week builds of the target account data, enrichment and sequencing layer so a new BDR can start calling brokers and shippers in week one.
+
+### dopay — Sales Development Representative
+- **Score** 8 · series a stage · 51-200 employees · only GTM role open — likely their first · Techstars 2014 — old cohort · posted 0d ago
+- **Site** https://dopay.com · **Posting** https://jobs.techstars.com/companies/dopay/jobs/101779479-sales-development-representative
+- **Contacted** Frans van Eersel, Founder & CEO — https://linkedin.com/in/frans-van-eersel-879882
+- **Contacted** Abdelhamid Morsy, Head of Sales — https://linkedin.com/in/morsy
+- **What they do** SaaS solution that helps corporates to compute and deliver payroll to both banked and unbanked workers.
+- **Why now** The SDR role posted today, but the background contradicts the first GTM hire read: dopay is 150-200 people growing 30% year over year and already has Abdelhamid Morsy as Head of Sales, so this is a team adding outbound capacity under existing leadership rather than starting from scratch.
+- **Opener sent** Frans, I noticed dopay just posted an SDR role in Cairo. I do short builds, usually a week, of the account data, enrichment and sequencing side of outbound, so a new rep is working a filtered list of corporates with unbanked payroll instead of sourcing from scratch.
