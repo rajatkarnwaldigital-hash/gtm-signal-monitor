@@ -1851,3 +1851,29 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **What they do** SaaS solution that helps corporates to compute and deliver payroll to both banked and unbanked workers.
 - **Why now** The SDR role posted today, but the background contradicts the first GTM hire read: dopay is 150-200 people growing 30% year over year and already has Abdelhamid Morsy as Head of Sales, so this is a team adding outbound capacity under existing leadership rather than starting from scratch.
 - **Opener sent** Frans, I noticed dopay just posted an SDR role in Cairo. I do short builds, usually a week, of the account data, enrichment and sequencing side of outbound, so a new rep is working a filtered list of corporates with unbanked payroll instead of sourcing from scratch.
+
+## 2026-12-04
+
+### Birdstop — Director of Marketing
+- **Score** 17 · pre seed stage · 11-50 employees · GTM leadership hire — owns the budget · only GTM role open — likely their first · posted 0d ago
+- **Site** https://birdstop.io · **Posting** https://jobs.techstars.com/companies/birdstop/jobs/101906488-director-of-marketing
+- **What they do** Birdstop, automated inspection and monitoring for physical assets from San Francisco
+- **Why now** They just posted a Director of Marketing today, their only open GTM role, on top of $9.2M raised, and the profile in the background belongs to a commercialization executive who spent two decades turning early-stage hardware into revenue, so the buyer understands GTM spend already.
+- **Opener sent** Hi Mike, saw Birdstop put up the Director of Marketing role today and it looks like the first real GTM hire on the team. I build the outbound plumbing before that person starts, usually in about a week, so things like asset owner and fleet signal lists, enrichment and a working sequence are live on day one instead of being built from scratch.
+
+### Hiveclass — Account Executive
+- **Score** 15 · seed stage · 11-50 employees · headcount shrinking (-7% YoY) · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://hiveclass.co · **Posting** https://jobs.techstars.com/companies/hiveclass/jobs/101917393-account-executive
+- **Contacted** Joe Titus, Co-Founder — https://linkedin.com/in/joe-titus-a789768
+- **What they do** Digital platform for modern, whole-child wellness resources serving educational institutions.
+- **Why now** Headcount is down about 7 percent year over year while they just posted their only GTM role, an Account Executive, which usually means one rep is expected to carry pipeline with no system behind them.
+- **Opener sent** Hi Joe, I noticed Hiveclass is hiring an Account Executive and it looks like the first dedicated sales seat. In roughly a week I can set up the district and school level prospect lists, enrichment and an outbound sequence so that AE walks into pipeline instead of a blank CRM.
+
+### Blink — Head of Demand Generation
+- **Score** 10 · series unknown stage · 51-200 employees · GTM leadership hire — owns the budget · only GTM role open — likely their first · Techstars 2014 — old cohort · posted 0d ago
+- **Site** https://joinblink.com · **Posting** https://jobs.techstars.com/companies/blink/jobs/101883907-head-of-demand-generation
+- **Contacted** Barry McDonagh, COO — https://linkedin.com/in/mcdonaghbj
+- **Contacted** Jason Griggs, Chief Revenue Officer — https://linkedin.com/in/jasonjgriggs
+- **What they do** Intelligence at work
+- **Why now** The background contradicts the first GTM hire read: Blink already has a CRO in Jason Griggs and has grown 140 percent year over year to 100-150 people, so the Head of Demand Generation posting is about feeding an existing enterprise sales org, not starting one.
+- **Opener sent** Hi Barry, saw the Head of Demand Generation opening at Blink, which with Jason already running revenue reads like you need pipeline volume rather than a new sales motion. I do one week builds of signal based outbound and enrichment pipelines, so the demand gen lead inherits working sources of pipeline instead of spending their first quarter wiring tools together.
