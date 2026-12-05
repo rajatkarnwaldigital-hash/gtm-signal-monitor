@@ -1877,3 +1877,28 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **What they do** Intelligence at work
 - **Why now** The background contradicts the first GTM hire read: Blink already has a CRO in Jason Griggs and has grown 140 percent year over year to 100-150 people, so the Head of Demand Generation posting is about feeding an existing enterprise sales org, not starting one.
 - **Opener sent** Hi Barry, saw the Head of Demand Generation opening at Blink, which with Jason already running revenue reads like you need pipeline volume rather than a new sales motion. I do one week builds of signal based outbound and enrichment pipelines, so the demand gen lead inherits working sources of pipeline instead of spending their first quarter wiring tools together.
+
+## 2026-12-05
+
+### Prediko — Account Executive US (First Sales Hire)
+- **Score** 20 · seed stage · 11-50 employees · founding hire — no GTM function exists yet · only GTM role open — likely their first · posted 1d ago
+- **Site** https://prediko.io · **Posting** https://jobs.techstars.com/companies/prediko/jobs/102000401-account-executive-us-first-sales-hire
+- **Contacted** Youri Moskovic, Co-Founder & CEO — https://linkedin.com/in/youri-moskovic-688a0a62
+- **What they do** Prediko is an e-commerce inventory planning platform that predicts inventory needs, minimizes stock outs and excess inventory.
+- **Why now** Youri is hiring Prediko's first US Account Executive (posted yesterday) off a $5.5M raise, and with hundreds of Shopify brands already on the product there is a pile of usage and install data no one has turned into outbound yet.
+- **Opener sent** Hi Youri, saw the Account Executive US role go up at Prediko yesterday and it looks like the first sales hire. I build outbound setups in about a week, so the AE lands with a Shopify brand signal list, enrichment and sequences already running instead of starting from an empty CRM.
+
+### Trexo Robotics — Director of Sales
+- **Score** 15 · pre seed stage · 11-50 employees · GTM leadership hire — owns the budget · only GTM role open — likely their first · Techstars 2017 — old cohort · posted 0d ago
+- **Site** https://trexorobotics.com · **Posting** https://jobs.techstars.com/companies/trexo-robotics/jobs/102062566-director-of-sales
+- **Contacted** Manmeet Maggu, CEO — https://linkedin.com/in/manmeetmaggu
+- **Contacted** Jenn Henry Horowitz, Head of Marketing — https://ca.linkedin.com/in/jennhorowitz
+- **What they do** Trexo Robotics is building exoskeleton devices for children with disabilities.
+- **Why now** The Director of Sales post went live today and would be Trexo's first real GTM owner after ten years of selling exoskeletons to hospitals and families across North America, so there is a decade of customer history to build a repeatable pipeline from.
+- **Opener sent** Hi Manmeet, I noticed the Director of Sales opening at Trexo went up today. In about a week I can stand up the outbound side for whoever takes it, hospital and clinic signal tracking, enriched contact data and follow up sequences, so they inherit a working pipeline rather than building one from scratch.
+
+### Sphero — Growth & Demand Generation Marketing Manager
+- **Score** 11 · series unknown stage · 1-10 employees · mid-level GTM hire · only GTM role open — likely their first · Techstars 2010 — old cohort · posted 1d ago
+- **Site** https://sphero.com · **Posting** https://jobs.techstars.com/companies/sphero/jobs/101923800-growth-demand-generation-marketing-manager
+- **Contacted** Ian Bernstein 🤖🛠️, Founder — https://linkedin.com/in/ianbernstein
+- **What they do** We create amazing connected toys.
