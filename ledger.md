@@ -1902,3 +1902,22 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **Site** https://sphero.com · **Posting** https://jobs.techstars.com/companies/sphero/jobs/101923800-growth-demand-generation-marketing-manager
 - **Contacted** Ian Bernstein 🤖🛠️, Founder — https://linkedin.com/in/ianbernstein
 - **What they do** We create amazing connected toys.
+
+## 2026-12-06
+
+### Photocert — Business Development Representative
+- **Score** 14 · seed stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://photocert.co.uk · **Posting** https://jobs.techstars.com/companies/photocert/jobs/102120317-business-development-representative
+- **Contacted** Pasquale Saviano, CEO — https://linkedin.com/in/ubnum
+- **Contacted** Paul D., Head of Business Development — https://linkedin.com/in/paul-davies-tech
+- **What they do** In an era where misinformation is rife, Photocert validates and certifies the authenticity of pictures and videos by generating a digital fingerprint.
+- **Why now** They just posted a BDR role today and already have a Head of Business Development in place, so this is the first rep hire under him and there is nothing built for that rep to work from; note the CEO is based in London rather than Charlotte, so any outreach should assume a UK and Europe timezone.
+- **Opener sent** Hi Pasquale, saw the BDR opening at Photocert today. Before that person starts I can build the outbound side they would otherwise spend their first two months assembling, things like a target list of fraud and document verification buyers, enrichment, and sequences ready to run, usually inside a week.
+
+### VOIDS — Account Executive (f/m/d) German Speaking - AI SaaS Start-up
+- **Score** 12 · pre seed stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://voids.ai · **Posting** https://jobs.techstars.com/companies/voids/jobs/102119401-account-executive-f-m-d-german-speaking-ai-saas-start-up
+- **Contacted** Jannik Semmelhaack, Co-Founder / CEO — https://linkedin.com/in/jannik-semmelhaack
+- **What they do** Providing technology empowering brands, businesses, and people to build a sustainable e-commerce ecosystem for all.
+- **Why now** The German speaking AE role went up today and Jannik's own profile says VOIDS is forecasting 3 billion dollars in net revenue for brands like 6PM, Creamy and HYROX, which is a much sharper pitch than the sustainability line in the company description and gives a very specific ICP to build lists against.
+- **Opener sent** Hi Jannik, I noticed you are hiring a German speaking AE for VOIDS. Given you are already planning inventory for brands like HYROX and 6PM, I can stand up the outbound setup for that AE in about a week, including a list of 7 to 10 figure consumer brands still running demand planning in Excel plus the sequences to reach them.
