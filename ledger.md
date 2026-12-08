@@ -1921,3 +1921,29 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **What they do** Providing technology empowering brands, businesses, and people to build a sustainable e-commerce ecosystem for all.
 - **Why now** The German speaking AE role went up today and Jannik's own profile says VOIDS is forecasting 3 billion dollars in net revenue for brands like 6PM, Creamy and HYROX, which is a much sharper pitch than the sustainability line in the company description and gives a very specific ICP to build lists against.
 - **Opener sent** Hi Jannik, I noticed you are hiring a German speaking AE for VOIDS. Given you are already planning inventory for brands like HYROX and 6PM, I can stand up the outbound setup for that AE in about a week, including a list of 7 to 10 figure consumer brands still running demand planning in Excel plus the sequences to reach them.
+
+## 2026-12-08
+
+### Wibo — Strategic Account Executive
+- **Score** 14 · seed stage · 51-200 employees · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://wibo.app · **Posting** https://jobs.techstars.com/companies/wibo/jobs/102186477-strategic-account-executive
+- **Contacted** Alessandro Busso, # Alessandro Busso Co Founder at Wibo | Superpowering Human and Artificial Intel — https://linkedin.com/in/alessandro-busso
+- **What they do** Wibo helps corporates retain talents using a community based, mobile first learning platform.
+- **Why now** Wibo posted a Strategic Account Executive role today and it is the only GTM seat open, so the first enterprise seller is walking into a Techstars '23 company with headcount up 30% but no outbound system behind them.
+- **Opener sent** Hi Alessandro, saw Wibo just opened the Strategic Account Executive role and it looks like the only GTM seat you have posted. I build outbound setups in about a week, so the person you hire starts with a target list of corporates, enrichment and sequences already running instead of building it from zero in month one.
+
+### Rwazi — Director of Business Development, Government Programs
+- **Score** 9 · series a stage · 51-200 employees · GTM leadership hire — owns the budget · 4 GTM roles open — team already exists · posted 0d ago
+- **Site** https://rwazi.com · **Posting** https://jobs.techstars.com/companies/rwazi/jobs/102267595-director-of-business-development-government-programs
+- **Contacted** Joseph Rutakangwa, Founder, CEO — https://linkedin.com/in/joseph-rutakangwa
+- **What they do** Rwazi makes actionable data from developing markets accessible to drive sales.
+- **Why now** Rwazi raised $20M and is hiring a Director of Business Development for Government Programs today, a motion that needs its own account list and signal tracking separate from the enterprise pipeline the existing GTM team already runs.
+- **Opener sent** Hi Joseph, noticed Rwazi is hiring a Director of Business Development for Government Programs. I do one week builds of outbound infrastructure, so I could have the public sector account list, enrichment and a working sequence in place before that director's first week ends.
+
+### Rwazi — Director of Marketing
+- **Score** 9 · series a stage · 51-200 employees · GTM leadership hire — owns the budget · 4 GTM roles open — team already exists · posted 0d ago
+- **Site** https://rwazi.com · **Posting** https://jobs.techstars.com/companies/rwazi/jobs/102267598-director-of-marketing
+- **Contacted** Joseph Rutakangwa, Founder, CEO — https://linkedin.com/in/joseph-rutakangwa
+- **What they do** Rwazi makes actionable data from developing markets accessible to drive sales.
+- **Why now** With four GTM roles open at once including a Director of Marketing, Rwazi is scaling a team faster than its pipeline plumbing, and the marketing lead will need signal and enrichment systems on day one to feed the sellers already in seat.
+- **Opener sent** Hi Joseph, saw the Director of Marketing opening alongside the other GTM roles at Rwazi. In roughly a week I can stand up the signal tracking and enrichment pipeline that feeds your sellers, so your new marketing lead inherits working infrastructure rather than a blank slate.
