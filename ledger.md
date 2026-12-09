@@ -1947,3 +1947,16 @@ The platform allows teams to run iterative experiments, compare variations, and 
 - **What they do** Rwazi makes actionable data from developing markets accessible to drive sales.
 - **Why now** With four GTM roles open at once including a Director of Marketing, Rwazi is scaling a team faster than its pipeline plumbing, and the marketing lead will need signal and enrichment systems on day one to feed the sellers already in seat.
 - **Opener sent** Hi Joseph, saw the Director of Marketing opening alongside the other GTM roles at Rwazi. In roughly a week I can stand up the signal tracking and enrichment pipeline that feeds your sellers, so your new marketing lead inherits working infrastructure rather than a blank slate.
+
+## 2026-12-09
+
+### FlapKap — Business Development Manager
+- **Score** 13 · seed stage · 51-200 employees · mid-level GTM hire · only GTM role open — likely their first · posted 0d ago
+- **Site** http://flapkap.com · **Posting** https://ae.linkedin.com/jobs/view/business-development-manager-at-flapkap-4499870653
+- **Contacted** Ahmad Coucha, Co-founder & CEO — https://linkedin.com/in/ahmad-coucha
+- **Contacted** Qays Muhammad, Senior Business Development Manager — https://linkedin.com/in/qays-muhammad-21218019b
+- **What they do** FlapKap develops a revenue-based financing solution platform for e-commerce and SaaS businesses. The company aims at helping e-commerce businesses and other consumer-facing industries like retail and restaurants scale their inventory and digital advertising through prompt funding, coupled with flexible repayment terms.
+
+FlapKap assesses businesses across multiple platforms, including e-commerce, advertising, online reviews, payment gateways, PoS systems, bank accounts, and Enterprise Resource Planning (ERP) platforms.
+- **Why now** They posted a Business Development Manager role today while running an 80-90 person team that grew 60% YoY on $38.8M raised, so this is less a first GTM hire than a team expansion, and the background contradicts the seed framing: a Senior Business Development Manager is already in seat, which means the new rep needs sourcing and enrichment pipelines built around existing process rather than from zero.
+- **Opener sent** Hi Ahmad, saw the Business Development Manager opening go up at FlapKap this week. Before that person lands I could spend a week wiring up a sourcing and enrichment pipeline for retail, ecommerce and restaurant SMEs across your UAE, Egypt and Saudi markets, so they walk into a working pipeline instead of a blank list.
