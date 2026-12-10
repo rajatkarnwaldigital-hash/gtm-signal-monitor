@@ -1960,3 +1960,40 @@ The platform allows teams to run iterative experiments, compare variations, and 
 FlapKap assesses businesses across multiple platforms, including e-commerce, advertising, online reviews, payment gateways, PoS systems, bank accounts, and Enterprise Resource Planning (ERP) platforms.
 - **Why now** They posted a Business Development Manager role today while running an 80-90 person team that grew 60% YoY on $38.8M raised, so this is less a first GTM hire than a team expansion, and the background contradicts the seed framing: a Senior Business Development Manager is already in seat, which means the new rep needs sourcing and enrichment pipelines built around existing process rather than from zero.
 - **Opener sent** Hi Ahmad, saw the Business Development Manager opening go up at FlapKap this week. Before that person lands I could spend a week wiring up a sourcing and enrichment pipeline for retail, ecommerce and restaurant SMEs across your UAE, Egypt and Saudi markets, so they walk into a working pipeline instead of a blank list.
+
+## 2026-12-10
+
+### InStockRx — Territory Business Development Manager, Pharmacy Network
+- **Score** 18 · series a stage · 11-50 employees · mid-level GTM hire · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://instockrx.com · **Posting** https://jobs.techstars.com/companies/instockrx/jobs/102571121-territory-business-development-manager-pharmacy-network
+- **Contacted** Mac Dougherty, Chief Executive Officer — https://linkedin.com/in/mac-dougherty
+- **What they do** Seamless Access to In-Stock Medication.
+- **Why now** They posted their first territory BD role today while the team has grown 260% YoY on a $5.1M raise, so a new rep is about to start calling independent and community pharmacies with no list, no enrichment and no sequence waiting for them.
+- **Opener sent** Mac, saw the Territory Business Development Manager post for the pharmacy network go up today. I build outbound infrastructure in about a week, so a pharmacy list segmented by type and region, enrichment, and sequences would be ready before your first territory hire picks up the phone.
+
+### Lazarus — Business Development Manager (APAC)
+- **Score** 13 · seed stage · 51-200 employees · mid-level GTM hire · only GTM role open — likely their first · posted 1d ago
+- **Site** https://lazarusai.com · **Posting** https://jobs.techstars.com/companies/lazarus/jobs/102458707-business-development-manager-apac
+- **Contacted** Ariel E., Cofounder & CEO — https://linkedin.com/in/arielelizarov
+- **Contacted** Michael Grady, # Michael Grady Revenue & GTM systems | Enterprise AI: defense, healthcare, manu — https://linkedin.com/in/michaeljosephgrady
+- **What they do** Lazarus uses historical patient data and deep learning to help predict the early onset of cancer, improving physician outcomes.
+- **Why now** The BD Manager for APAC is the only GTM role open, meaning a single person is expected to open a new region from scratch, and one of their listed contacts, Michael Grady, describes exactly the problem of tracking dead-end sales calls until the pattern showed they were selling to the wrong market.
+- **Opener sent** Ariel, noticed the Business Development Manager role for APAC is the only GTM opening right now. Opening a new region usually means someone spends their first month building lists by hand, and I can hand that over as a working signal and enrichment setup in about a week.
+
+### Qashio — Business Development Manager - Velocity
+- **Score** 9 · series unknown stage · 51-200 employees · mid-level GTM hire · only GTM role open — likely their first · posted 0d ago
+- **Site** http://qashio.com · **Posting** https://careers.qashio.com/jobs/8866095-business-development-manager-velocity
+- **Contacted** Armin Moradi, CEO & Co-Founder — https://linkedin.com/in/arminmoradi
+- **Contacted** Emma Hughes, # Emma Hughes Commercial Director at Qashio | Driving Revenue Growth, GTM Strate — https://linkedin.com/in/emma-hughes90
+- **What they do** Qashio is a financial technology company that provides corporate expense management and spend control software for businesses. The platform combines corporate payment cards, expense tracking tools, approval workflows, invoice management, and accounts payable automation into a single system used by companies to manage operational spending.
+- **Why now** Headcount is up 50% YoY on $32.3M raised and they just posted a Velocity BD role today, which usually means a high volume SMB motion that needs a pipeline engine rather than another manual prospector.
+- **Opener sent** Armin, saw the Business Development Manager for Velocity posted today. For a velocity motion the bottleneck is usually top of funnel volume, and I can stand up the signal tracking, enrichment and automated sequences behind it in roughly a week so the new hire starts with pipeline instead of a blank CRM.
+
+### OpenLoop — Senior Manager, Demand Generation, Health Systems & Employer
+- **Score** 8 · series a stage · mid-level GTM hire · posted 1d ago
+- **Site** https://openloophealth.com · **Posting** https://jobs.techstars.com/companies/openloop/jobs/102465729-senior-manager-demand-generation-health-systems-employer
+- **Contacted** Jon Lensing MD, Co-Founder and CEO — https://linkedin.com/in/jon-lensing
+- **Contacted** Bailey Hawn, MBA, Vice President of Business Development — https://linkedin.com/in/baileyhawn
+- **What they do** OpenLoop is a digital health company that offers comprehensive telehealth solutions, providing a full-stack, white-label infrastructure for healthcare organizations.
+- **Why now** They are hiring a Senior Manager of Demand Gen aimed specifically at health systems and employers, a new segment motion on top of 60% headcount growth and a $27.1M raise, and that person will need the data and campaign plumbing before they can generate anything.
+- **Opener sent** Jon, saw the Senior Manager, Demand Generation role for health systems and employers. I do one week builds of the plumbing underneath demand gen, things like account signal tracking, enrichment and automated outbound, so whoever takes that role is not spending month one assembling tools.
