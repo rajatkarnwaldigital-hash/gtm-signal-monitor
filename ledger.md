@@ -1997,3 +1997,29 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** OpenLoop is a digital health company that offers comprehensive telehealth solutions, providing a full-stack, white-label infrastructure for healthcare organizations.
 - **Why now** They are hiring a Senior Manager of Demand Gen aimed specifically at health systems and employers, a new segment motion on top of 60% headcount growth and a $27.1M raise, and that person will need the data and campaign plumbing before they can generate anything.
 - **Opener sent** Jon, saw the Senior Manager, Demand Generation role for health systems and employers. I do one week builds of the plumbing underneath demand gen, things like account signal tracking, enrichment and automated outbound, so whoever takes that role is not spending month one assembling tools.
+
+## 2026-12-11
+
+### BOOMROOM Fitness — Head of Sales, EMEA
+- **Score** 12 · pre seed stage · 1-10 employees · GTM leadership hire — owns the budget · 5 GTM roles open — team already exists · posted 0d ago
+- **Site** https://boomroom.fit · **Posting** https://jobs.techstars.com/companies/boomroom-fitness-2/jobs/102622601-head-of-sales-emea
+- **Contacted** Abdullah Alahmadi, Co-Founder & CEO — https://linkedin.com/in/abdullah-alahmadi-160622141
+- **What they do** BOOMROOM gives users personalized business coaching and backend technology to help them build their brand and streamline operations
+- **Why now** They posted a Head of Sales for EMEA today alongside four other GTM roles while still pre-seed at under 10 people, so a regional sales leader is about to land with no pipeline system to inherit.
+- **Opener sent** Hi Abdullah, saw the Head of Sales EMEA opening go up today alongside the other GTM roles at BOOMROOM. Before that person starts, I can spend a week building the EMEA target list, enrichment and outbound sequences so they walk into live pipeline instead of an empty CRM.
+
+### BOOMROOM Fitness — Head of Sales, APAC
+- **Score** 12 · pre seed stage · 1-10 employees · GTM leadership hire — owns the budget · 5 GTM roles open — team already exists · posted 0d ago
+- **Site** https://boomroom.fit · **Posting** https://jobs.techstars.com/companies/boomroom-fitness-2/jobs/102622593-head-of-sales-apac
+- **Contacted** Abdullah Alahmadi, Co-Founder & CEO — https://linkedin.com/in/abdullah-alahmadi-160622141
+- **What they do** BOOMROOM gives users personalized business coaching and backend technology to help them build their brand and streamline operations
+- **Why now** The APAC Head of Sales req went live the same day as the EMEA one, which means two regions are being opened at once from a team of under 10 with no shared outbound setup behind either.
+- **Opener sent** Hi Abdullah, noticed you are opening APAC and EMEA sales leadership at the same time. I build one-week GTM setups for exactly this moment, so both regions get the same lead sourcing, enrichment and sequencing rather than each new hire inventing their own.
+
+### Trellis Health — Product Marketing Lead, Employee Benefits
+- **Score** 9 · pre seed stage · 11-50 employees · headcount shrinking (-8% YoY) · mid-level GTM hire · 4 GTM roles open — team already exists · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://jointrellsihealth.com · **Posting** https://jobs.techstars.com/companies/trellis-health/jobs/102684632-product-marketing-lead-employee-benefits
+- **Contacted** Estelle Giraud, PhD, CEO and Cofounder — https://linkedin.com/in/estelle-giraud
+- **What they do** Modern personal health software for you to access your past, manage your present, and build a foundation for the future of your family's health.
+- **Why now** Trellis has $4.2M raised and is hiring a Product Marketing Lead specifically for Employee Benefits today, which is a new buyer segment for a consumer health product and headcount is down 8 percent, so there is no spare capacity to build the outbound motion for it.
+- **Opener sent** Hi Estelle, I saw the Product Marketing Lead role for Employee Benefits at Trellis. Selling into benefits teams is a very different list than consumer health, and in about a week I could have the employer and broker target list, enrichment and a first outbound sequence running so your new hire starts with real conversations.
