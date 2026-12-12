@@ -2023,3 +2023,30 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Modern personal health software for you to access your past, manage your present, and build a foundation for the future of your family's health.
 - **Why now** Trellis has $4.2M raised and is hiring a Product Marketing Lead specifically for Employee Benefits today, which is a new buyer segment for a consumer health product and headcount is down 8 percent, so there is no spare capacity to build the outbound motion for it.
 - **Opener sent** Hi Estelle, I saw the Product Marketing Lead role for Employee Benefits at Trellis. Selling into benefits teams is a very different list than consumer health, and in about a week I could have the employer and broker target list, enrichment and a first outbound sequence running so your new hire starts with real conversations.
+
+## 2026-12-12
+
+### Mercately — Sales Development Representative
+- **Score** 15 · seed stage · 11-50 employees · headcount shrinking (-5% YoY) · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://mercately.com · **Posting** https://jobs.techstars.com/companies/mercately/jobs/102835839-sales-development-representative
+- **Contacted** Henry Sebastián Remache, Cofounder & CEO — https://linkedin.com/in/henryremache
+- **Contacted** Paúl Velásquez, Co-founder / CRO — https://linkedin.com/in/pvelasquezcarrera
+- **What they do** Mercately is an ecommerce platform for messaging apps. We offer a CRM with omnichannel communications that helps SMEs to increase their sales
+- **Why now** Seed-stage Techstars 2023 company with headcount down 5% YoY posting its first SDR role today, so they are betting on outbound to grow without adding more heads and have no system for that rep to plug into.
+- **Opener sent** Henry, saw Mercately just opened an SDR role. Before that rep starts, I can build the outbound side they would otherwise spend their first two months figuring out: a lead list pipeline for LatAm SMEs, enrichment, and sequences wired into your CRM, in about a week.
+
+### Taizen — Sales Development Representative (SDR) - Outbound
+- **Score** 15 · pre seed stage · 11-50 employees · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://usetaizen.com · **Posting** https://jobs.techstars.com/companies/taizen-2-addab908-4b81-4f30-bec5-315db9d0ef85/jobs/102835848-sales-development-representative-sdr-outbound
+- **Contacted** Victor Chima, Co-Founder & CEO — https://linkedin.com/in/vchima
+- **What they do** LogSpend is a software company that provides End-to-end LLMOps platform for performance evaluation.
+- **Why now** Victor is building AI agents for GTM teams and publicly wrote about reps taking until May to learn the pitch, yet Taizen just posted its first outbound SDR with only $120K raised and a 10-20 person team, so internal GTM plumbing is the obvious gap.
+- **Opener sent** Victor, I read your point about a rep joining in January and not really pitching well until May, and then saw the outbound SDR opening. I do one-week builds of the outbound layer underneath a first rep, signal tracking, enrichment, and sequences, so day one looks more like month three.
+
+### Careerflow — Growth Marketing Manager
+- **Score** 8 · pre seed stage · 51-200 employees · stage data unreliable — board said 1-10, Exa says 50-60 employees · mid-level GTM hire · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://careerflow.ai · **Posting** https://jobs.techstars.com/companies/careerflow/jobs/102813239-growth-marketing-manager
+- **Contacted** Puneet Kohli, Chief Executive Officer — https://linkedin.com/in/punkohl
+- **What they do** Improving job placement outcomes for individuals and organizations through AI-assisted products and tooling.
+- **Why now** Careerflow is at 50-60 people and growing 60% YoY (the board's 1-10 figure is wrong, trust the Exa headcount) but is only now hiring its first Growth Marketing Manager, which means a large team is running without an outbound or signal system.
+- **Opener sent** Puneet, noticed the Growth Marketing Manager opening at Careerflow. For a company already past 50 people, that hire usually lands with no pipeline infrastructure, so I build it in a week: signal tracking on companies hiring or laying off, enrichment, and automated sequences ready for them on day one.
