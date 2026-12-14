@@ -2050,3 +2050,13 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Improving job placement outcomes for individuals and organizations through AI-assisted products and tooling.
 - **Why now** Careerflow is at 50-60 people and growing 60% YoY (the board's 1-10 figure is wrong, trust the Exa headcount) but is only now hiring its first Growth Marketing Manager, which means a large team is running without an outbound or signal system.
 - **Opener sent** Puneet, noticed the Growth Marketing Manager opening at Careerflow. For a company already past 50 people, that hire usually lands with no pipeline infrastructure, so I build it in a week: signal tracking on companies hiring or laying off, enrichment, and automated sequences ready for them on day one.
+
+## 2026-12-14
+
+### ATOM — Business Development Representative Brasil
+- **Score** 11 · seed stage · 51-200 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://atomchat.io · **Posting** https://jobs.techstars.com/companies/atom-2-1ce1fe2a-0966-4f29-ad73-ecd5e66fb53f/jobs/102880302-business-development-representative-brasil
+- **Contacted** Erick Holmann, Co-founder & CEO — https://linkedin.com/in/erickholmann
+- **What they do** Atom helps companies increase their sales teams' productivity by engaging customers via the messaging apps they use. Think Hubspot Lead Scoring for WhatsApp.
+- **Why now** They posted a BDR role for Brazil today and it is their only open GTM seat, so a first rep is about to land in a new market with no pipeline system waiting for them; the team is already 150-200 and up 30% YoY on a $3.8M seed, so the budget and the urgency are both real.
+- **Opener sent** Erick, saw the BDR Brasil opening go up today and it looks like the first dedicated seller for that market. Before they start I could build the outbound side in about a week, lead sourcing and enrichment for Brazilian accounts plus WhatsApp and email sequences wired to a signal list, so day one is calls instead of list building.
