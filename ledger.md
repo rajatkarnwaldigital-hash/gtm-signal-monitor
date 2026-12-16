@@ -2105,3 +2105,13 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Oper creates world-class digital mortgage experiences.
 - **Why now** They are hiring a single AI-native Senior AE for DACH while already serving over 20 lenders in six countries, so the expansion motion into a new market is riding on one rep with no territory system behind them.
 - **Opener sent** Geert, saw Oper is hiring an AI-native Senior Account Executive for DACH. Given you are already live with lenders in six countries, I could spend a week building the DACH side of that, lender and mortgage origination signals, enriched contact data and the outbound sequences, so the new AE has a territory mapped before day one.
+
+## 2026-12-16
+
+### JusticeText — Account Executive
+- **Score** 14 · seed stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://justicetext.com · **Posting** https://jobs.techstars.com/companies/justicetext/jobs/103086309-account-executive
+- **Contacted** Devshi Mehrotra, Co-Founder and CEO — https://linkedin.com/in/devshi-mehrotra-a3215912a
+- **What they do** JusticeText is an audiovisual evidence management platform designed to produce fairer outcomes in the criminal justice system by expediting the review of body camera footage, interrogation videos, jail calls, and more.
+- **Why now** They posted an Account Executive role today and it is the only GTM role open at a 10-20 person seed company that has raised $5.7M, so the first seller will land with no pipeline system, no enrichment on public defender offices, and no sequences to inherit.
+- **Opener sent** Devshi, saw the Account Executive opening at JusticeText go up today. Before that person starts, I can spend a week building the outbound side they would otherwise build themselves: a list of public defender and legal aid offices with the right contacts enriched, plus the sequences and tracking to work it from day one.
