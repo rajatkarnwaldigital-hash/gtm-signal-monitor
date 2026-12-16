@@ -2060,3 +2060,48 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Atom helps companies increase their sales teams' productivity by engaging customers via the messaging apps they use. Think Hubspot Lead Scoring for WhatsApp.
 - **Why now** They posted a BDR role for Brazil today and it is their only open GTM seat, so a first rep is about to land in a new market with no pipeline system waiting for them; the team is already 150-200 and up 30% YoY on a $3.8M seed, so the budget and the urgency are both real.
 - **Opener sent** Erick, saw the BDR Brasil opening go up today and it looks like the first dedicated seller for that market. Before they start I could build the outbound side in about a week, lead sourcing and enrichment for Brazilian accounts plus WhatsApp and email sequences wired to a signal list, so day one is calls instead of list building.
+
+## 2026-12-16
+
+### Trellis Health — Head of Indirect GTM Operations
+- **Score** 18 · pre seed stage · 11-50 employees · headcount shrinking (-8% YoY) · GTM leadership hire — owns the budget · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://jointrellsihealth.com · **Posting** https://jobs.techstars.com/companies/trellis-health/jobs/102973897-head-of-indirect-gtm-operations
+- **Contacted** Estelle Giraud, PhD, CEO and Cofounder — https://linkedin.com/in/estelle-giraud
+- **What they do** Modern personal health software for you to access your past, manage your present, and build a foundation for the future of your family's health.
+- **Why now** Techstars 2023 company with $4.2M raised just posted a Head of Indirect GTM Operations role, their only open GTM seat, while headcount has actually shrunk 8% year over year, so the new leader will land with no pipeline infrastructure and a small team to build it.
+- **Opener sent** Estelle, saw Trellis is bringing on a Head of Indirect GTM Operations. Before they start I could stand up the plumbing in about a week, partner and channel signal tracking, enriched target lists and the outbound sequences behind them, so day one is running a system instead of building one.
+
+### CERPRO — Head of Sales (m/w/d)
+- **Score** 14 · pre seed stage · 11-50 employees · GTM leadership hire — owns the budget · 4 GTM roles open — team already exists · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://cerpro.io · **Posting** https://jobs.techstars.com/companies/cerpro/jobs/103051227-head-of-sales-m-w-d
+- **Contacted** Frederik Frei, Co-Founder — https://linkedin.com/in/frederik-frei-87050119a
+- **Contacted** Sina Bodin, Head of Marketing and Growth — https://linkedin.com/in/sina-bodin-82aa2287
+- **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
+- **Why now** Team grew 460% in a year and they now have four GTM roles open including a Head of Sales, which usually means hiring is outpacing the systems the sellers will use.
+- **Opener sent** Frederik, noticed CERPRO is hiring a Head of Sales alongside a few other GTM roles after a big year of headcount growth. I build outbound infrastructure in roughly a week, things like signal tracking on DACH manufacturers, enrichment pipelines and sequences, so your Head of Sales inherits something working instead of a blank CRM.
+
+### BOOMROOM Fitness — SMB Sales Development Representative
+- **Score** 13 · pre seed stage · 1-10 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://boomroom.fit · **Posting** https://jobs.techstars.com/companies/boomroom-fitness-2/jobs/103049654-smb-sales-development-representative
+- **Contacted** Abdullah Alahmadi, Co-Founder & CEO — https://linkedin.com/in/abdullah-alahmadi-160622141
+- **What they do** BOOMROOM gives users personalized business coaching and backend technology to help them build their brand and streamline operations
+- **Why now** Under ten people and posting what looks like their first SMB SDR role today, so there is no lead sourcing or sequencing layer for that rep to inherit.
+- **Opener sent** Abdullah, saw BOOMROOM is hiring an SMB Sales Development Representative. For a team your size I usually spend a week building the part that rep needs before they arrive, a sourced and enriched SMB list plus the outbound sequences to work it, so they are booking meetings in week one rather than building lists.
+
+### Bild — Business Development Representative
+- **Score** 13 · series a stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://getbild.com · **Posting** https://jobs.techstars.com/companies/bild/jobs/102963639-business-development-representative
+- **Contacted** Pradyut Paul, CEO & Co-Founder — https://linkedin.com/in/pradyutpaul
+- **Contacted** Tarik Zaimović, Partner & Business Development Director (successfully exited) — https://linkedin.com/in/tarik-zaimovic
+- **What they do** Collaborate with your manufacturers in real-time.
+- **Why now** Series A with $12.2M raised and 80% headcount growth, yet the BDR posted today is their only open GTM role, which points to a first dedicated outbound hire with no system behind it.
+- **Opener sent** Pradyut, saw Bild posted a Business Development Representative role. If that is your first dedicated outbound seat, I can spend a week building what sits under it, hardware team buying signals, enriched account lists and the sequences, so the BDR starts with a working pipeline motion.
+
+### Oper Credits — AI-Native Senior Account Executive - DACH
+- **Score** 13 · series a stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://opercredits.com · **Posting** https://jobs.techstars.com/companies/oper-credits-2/jobs/103053749-ai-native-senior-account-executive-dach
+- **Contacted** Geert Van Kerckhoven, CEO & Co-Founder — https://linkedin.com/in/geertvankerckhoven
+- **Contacted** Christine Hick, Head of Growth — https://linkedin.com/in/christinehick
+- **What they do** Oper creates world-class digital mortgage experiences.
+- **Why now** They are hiring a single AI-native Senior AE for DACH while already serving over 20 lenders in six countries, so the expansion motion into a new market is riding on one rep with no territory system behind them.
+- **Opener sent** Geert, saw Oper is hiring an AI-native Senior Account Executive for DACH. Given you are already live with lenders in six countries, I could spend a week building the DACH side of that, lender and mortgage origination signals, enriched contact data and the outbound sequences, so the new AE has a territory mapped before day one.
