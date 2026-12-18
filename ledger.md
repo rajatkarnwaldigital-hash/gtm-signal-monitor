@@ -2115,3 +2115,39 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** JusticeText is an audiovisual evidence management platform designed to produce fairer outcomes in the criminal justice system by expediting the review of body camera footage, interrogation videos, jail calls, and more.
 - **Why now** They posted an Account Executive role today and it is the only GTM role open at a 10-20 person seed company that has raised $5.7M, so the first seller will land with no pipeline system, no enrichment on public defender offices, and no sequences to inherit.
 - **Opener sent** Devshi, saw the Account Executive opening at JusticeText go up today. Before that person starts, I can spend a week building the outbound side they would otherwise build themselves: a list of public defender and legal aid offices with the right contacts enriched, plus the sequences and tracking to work it from day one.
+
+## 2026-12-18
+
+### MedThread — Account Executive II, Large Accounts
+- **Score** 15 · seed stage · 1-10 employees · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://parambil.com · **Posting** https://jobs.techstars.com/companies/medthread-2/jobs/103283655-account-executive-ii-large-accounts
+- **Contacted** Sara Cordrey, Founder & CEO — https://linkedin.com/in/sara-dwyer
+- **What they do** Automatically gathers and curates patient histories for provider offices to reduce time spent calling and faxing.
+- **Why now** They posted an Account Executive II for large accounts today alongside a separate AE I opening, which means they are standing up a sales team rather than filling one seat, and whoever lands first will have no pipeline system waiting for them; note the background text here is the CTO profile (Philip Lilavois) rather than the listed contact, and headcount is given as 1-10 while the second MedThread listing says 20-30, so treat the team numbers as unreliable.
+- **Opener sent** Hi Sara, saw MedThread put up both an AE I and an AE II for large accounts at the same time, which usually means the first reps arrive before there is any pipeline system for them to work. I build outbound infrastructure in about a week, so targeting and sequencing for provider offices is live the day they start.
+
+### MedThread — Account Executive I
+- **Score** 14 · seed stage · 11-50 employees · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://parambil.com · **Posting** https://jobs.techstars.com/companies/medthread-2/jobs/103283652-account-executive-i
+- **Contacted** Sara Cordrey, Founder & CEO — https://linkedin.com/in/sara-dwyer
+- **What they do** Automatically gathers and curates patient histories for provider offices to reduce time spent calling and faxing.
+- **Why now** Seed AE I role posted today on top of $8M raised and roughly doubled headcount, so the hiring is funded and the first reps will need a repeatable source of provider-office meetings; worth flagging that the attached profile describes Sara as CEO of Parambil rather than MedThread, so confirm the right entity before reaching out.
+- **Opener sent** Hi Sara, the AE I posting caught my eye since bringing on a junior rep right after an $8M raise usually works only if the lead flow and sequences already exist. I do one week builds of exactly that, enrichment on provider offices plus the outbound that feeds a new rep's calendar.
+
+### OpenLoop — Director of Sales, SMB
+- **Score** 14 · series a stage · GTM leadership hire — owns the budget · only GTM role open — likely their first · posted 1d ago
+- **Site** https://openloophealth.com · **Posting** https://jobs.techstars.com/companies/openloop/jobs/103215616-director-of-sales-smb
+- **Contacted** Jon Lensing MD, Co-Founder and CEO — https://linkedin.com/in/jon-lensing
+- **Contacted** Bailey Hawn, MBA, Vice President of Business Development — https://linkedin.com/in/baileyhawn
+- **What they do** OpenLoop is a digital health company that offers comprehensive telehealth solutions, providing a full-stack, white-label infrastructure for healthcare organizations.
+- **Why now** The Director of Sales for SMB is the only GTM role open and SMB is a different motion from the enterprise telehealth deals OpenLoop runs today, so a new segment needs its own list, signals and sequences from scratch; the 800-900 headcount in the background contradicts the early-stage framing, so sell this as a new-segment build rather than a first GTM hire.
+- **Opener sent** Hi Jon, the Director of Sales for SMB stood out because selling white label telehealth to smaller clinics needs a totally different list and motion than your larger accounts. I could have the SMB targeting, enrichment and first outbound sequences running within a week so your new director inherits pipeline instead of a blank slate.
+
+### ArchiPro — Performance Marketing Manager
+- **Score** 12 · series a stage · 51-200 employees · mid-level GTM hire · only GTM role open — likely their first · posted 1d ago
+- **Site** http://archipro.co.nz · **Posting** https://nz.linkedin.com/jobs/view/performance-marketing-manager-at-archipro-4500666165
+- **Contacted** Milot Zeqiri, Founder, CEO — https://linkedin.com/in/milot-zeqiri-2b567995
+- **Contacted** Danny Lavell, Head of Sales - ANZ — https://linkedin.com/in/dannylavell
+- **What they do** ArchiPro serves as a comprehensive platform that streamlines the architectural process for homeowners. It facilitates connections between architects, designers, builders, and product suppliers, leveraging technology to enhance brand visibility. Homeowners utilize ArchiPro to generate ideas, conduct research, engage professionals, discover products, and oversee their projects. The platform boasts a wide array of building, construction, and interior and exterior products. It assists in project planning through curated design boards, enables communication with professionals and brands via email, allows management of product orders, and provides access to expert insights and instructional guides.
+- **Why now** They posted a Performance Marketing Manager one day ago and your note says it is the only GTM role open, which pairs with Milot's stated push across New Zealand, Australia and the United States, so paid demand will need an outbound and routing layer behind it to convert brands and professionals in a new market.
+- **Opener sent** Hi Milot, saw the Performance Marketing Manager opening and noticed ArchiPro is now operating across New Zealand, Australia and the US. Most of the time paid spend in a new market stalls without outbound to go straight at brands and professionals, and that is the kind of pipeline system I set up in about a week.
