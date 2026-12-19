@@ -2151,3 +2151,31 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** ArchiPro serves as a comprehensive platform that streamlines the architectural process for homeowners. It facilitates connections between architects, designers, builders, and product suppliers, leveraging technology to enhance brand visibility. Homeowners utilize ArchiPro to generate ideas, conduct research, engage professionals, discover products, and oversee their projects. The platform boasts a wide array of building, construction, and interior and exterior products. It assists in project planning through curated design boards, enables communication with professionals and brands via email, allows management of product orders, and provides access to expert insights and instructional guides.
 - **Why now** They posted a Performance Marketing Manager one day ago and your note says it is the only GTM role open, which pairs with Milot's stated push across New Zealand, Australia and the United States, so paid demand will need an outbound and routing layer behind it to convert brands and professionals in a new market.
 - **Opener sent** Hi Milot, saw the Performance Marketing Manager opening and noticed ArchiPro is now operating across New Zealand, Australia and the US. Most of the time paid spend in a new market stalls without outbound to go straight at brands and professionals, and that is the kind of pipeline system I set up in about a week.
+
+## 2026-12-19
+
+### Vortex IQ — Sales lead (North America)
+- **Score** 19 · seed stage · 11-50 employees · mid-level GTM hire · only GTM role open — likely their first · Techstars 2024 — recent cohort · posted 0d ago
+- **Site** https://vortexiq.ai · **Posting** https://jobs.techstars.com/companies/vortex-iq/jobs/103417346-sales-lead-north-america
+- **Contacted** Susant Patro, CEO and Co-Founder — https://linkedin.com/in/susantpatro247
+- **Contacted** Gary Touhtarian, Sales Lead — https://linkedin.com/in/gary-touhtarian-45766112
+- **What they do** SaaS platforms for rapid deployment and test solutions on Adobe Commerce, Magento 2 and BigCommerce
+- **Why now** Posted their first North America sales lead role today while running on a $1M seed out of Techstars 2024 and growing headcount 80% YoY, so a US pipeline has to exist before that hire lands.
+- **Opener sent** Susant, saw you just opened the North America sales lead role at Vortex IQ. Before that person starts I could build the outbound layer they would otherwise spend their first month assembling: a list of Adobe Commerce, Magento 2 and BigCommerce stores, enrichment on their tech stack, and sequences ready to run, usually about a week of work.
+
+### Trellis Health — GPro Expansion Sales Manager
+- **Score** 15 · pre seed stage · 11-50 employees · headcount shrinking (-8% YoY) · mid-level GTM hire · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://jointrellsihealth.com · **Posting** https://jobs.techstars.com/companies/trellis-health/jobs/103405846-gpro-expansion-sales-manager
+- **Contacted** Estelle Giraud, PhD, CEO and Cofounder — https://linkedin.com/in/estelle-giraud
+- **What they do** Modern personal health software for you to access your past, manage your present, and build a foundation for the future of your family's health.
+- **Why now** Pre-seed with $4.2M raised and headcount actually down 8% YoY, yet they just posted a GPro expansion sales manager today, which means one person is expected to carry revenue with no GTM system behind them.
+- **Opener sent** Estelle, I noticed the GPro Expansion Sales Manager opening at Trellis Health. With a small team, that hire will land faster if the target list, enrichment and follow-up sequences already exist, which is roughly a one week build I do for founders before the rep starts.
+
+### Leucine — Enterprise Account Executive, Life Sciences Software
+- **Score** 10 · series a stage · 51-200 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://leucinetech.com · **Posting** https://jobs.techstars.com/companies/leucine/jobs/103447346-enterprise-account-executive-life-sciences-software
+- **Contacted** Mustaq Singh Bijral, Co-Founder, Head of Product — https://linkedin.com/in/mbijral
+- **Contacted** Jenil Dedhia, Business Development Manager — https://linkedin.com/in/jenil-dedhia
+- **What they do** A proactive digital manufacturing platform that enables better drug product quality and patient safety.
+- **Why now** Series A with 51-200 people but the enterprise AE for life sciences software posted today is their only open GTM role, so the first dedicated seller is walking into a company with engineering scale and no outbound machine.
+- **Opener sent** Mustaq, saw Leucine is hiring an Enterprise Account Executive for life sciences software. I build the groundwork those hires usually lack: a mapped list of drug manufacturing sites, signals on audits and facility expansions, and sequences wired up, typically done in about a week.
