@@ -2179,3 +2179,13 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** A proactive digital manufacturing platform that enables better drug product quality and patient safety.
 - **Why now** Series A with 51-200 people but the enterprise AE for life sciences software posted today is their only open GTM role, so the first dedicated seller is walking into a company with engineering scale and no outbound machine.
 - **Opener sent** Mustaq, saw Leucine is hiring an Enterprise Account Executive for life sciences software. I build the groundwork those hires usually lack: a mapped list of drug manufacturing sites, signals on audits and facility expansions, and sequences wired up, typically done in about a week.
+
+## 2026-12-22
+
+### ClubReq — Redbull Sales Manager
+- **Score** 18 · pre seed stage · 1-10 employees · mid-level GTM hire · only GTM role open — likely their first · Techstars 2024 — recent cohort · posted 0d ago
+- **Site** https://clubreq.com · **Posting** https://jobs.techstars.com/companies/clubreq/jobs/103650014-redbull-sales-manager
+- **Contacted** Art Fields, Founder & CEO — https://linkedin.com/in/artclubreq
+- **What they do** Recruiting made Simple
+- **Why now** They posted their first and only GTM role today, and Art is a Techstars '24 founder already splitting attention with LabWrk (20,000 sessions booked, 50+ trainers), so a sales manager is about to land with no pipeline system to inherit.
+- **Opener sent** Art, saw ClubReq just posted the Redbull Sales Manager role today. Before they start, I can spend a week building the outbound side they would otherwise spend their first month assembling: a signal list of hiring-heavy orgs, enrichment, and sequences wired to your inbox so day one is calls instead of setup.
