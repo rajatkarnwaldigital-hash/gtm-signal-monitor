@@ -2189,3 +2189,14 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Recruiting made Simple
 - **Why now** They posted their first and only GTM role today, and Art is a Techstars '24 founder already splitting attention with LabWrk (20,000 sessions booked, 50+ trainers), so a sales manager is about to land with no pipeline system to inherit.
 - **Opener sent** Art, saw ClubReq just posted the Redbull Sales Manager role today. Before they start, I can spend a week building the outbound side they would otherwise spend their first month assembling: a signal list of hiring-heavy orgs, enrichment, and sequences wired to your inbox so day one is calls instead of setup.
+
+## 2026-12-23
+
+### Qashio — Business Development Manager (UK Market)
+- **Score** 9 · series unknown stage · 51-200 employees · mid-level GTM hire · only GTM role open — likely their first · posted 0d ago
+- **Site** http://qashio.com · **Posting** https://careers.qashio.com/jobs/8938263-business-development-manager-uk-market
+- **Contacted** Armin Moradi, CEO & Co-Founder — https://linkedin.com/in/arminmoradi
+- **Contacted** Emma Hughes, # Emma Hughes Commercial Director at Qashio | Driving Revenue Growth, GTM Strate — https://linkedin.com/in/emma-hughes90
+- **What they do** Qashio is a financial technology company that provides corporate expense management and spend control software for businesses. The platform combines corporate payment cards, expense tracking tools, approval workflows, invoice management, and accounts payable automation into a single system used by companies to manage operational spending.
+- **Why now** They posted a Business Development Manager for the UK market today, which is a first sales hire into a brand new geography for a Dubai-based team that has already raised $32.3M and grown headcount 40% year over year, so there is budget and urgency but no UK pipeline system for that person to walk into.
+- **Opener sent** Armin, saw the Business Development Manager opening for the UK market go up at Qashio today. I build outbound infrastructure for first hires into a new region, usually in about a week: a UK target list with firmographic and finance-stack enrichment, trigger alerts for companies worth a call, and the sequences wired up so whoever you hire starts on day one with live pipeline instead of a blank CRM.
