@@ -2200,3 +2200,13 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Qashio is a financial technology company that provides corporate expense management and spend control software for businesses. The platform combines corporate payment cards, expense tracking tools, approval workflows, invoice management, and accounts payable automation into a single system used by companies to manage operational spending.
 - **Why now** They posted a Business Development Manager for the UK market today, which is a first sales hire into a brand new geography for a Dubai-based team that has already raised $32.3M and grown headcount 40% year over year, so there is budget and urgency but no UK pipeline system for that person to walk into.
 - **Opener sent** Armin, saw the Business Development Manager opening for the UK market go up at Qashio today. I build outbound infrastructure for first hires into a new region, usually in about a week: a UK target list with firmographic and finance-stack enrichment, trigger alerts for companies worth a call, and the sequences wired up so whoever you hire starts on day one with live pipeline instead of a blank CRM.
+
+## 2026-12-24
+
+### Locus Lock — Technical Account Executive
+- **Score** 18 · seed stage · 1-10 employees · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://locuslock.com · **Posting** https://jobs.techstars.com/companies/locus-lock/jobs/103951798-technical-account-executive
+- **Contacted** Hailey Nichols, Founder and CEO — https://linkedin.com/in/hailey-nichols
+- **What they do** Locus Lock provides next-generation GPS solutions to businesses all around the world.
+- **Why now** They closed a venture round in September 2026 and just posted a Technical Account Executive today, which looks like the first GTM hire on a 1-10 person team that has grown 80% year over year, so there is funding and urgency but nothing for that AE to plug into.
+- **Opener sent** Hi Hailey, saw the Technical Account Executive opening at Locus Lock go up today. I build outbound infrastructure for teams making their first GTM hire, and in about a week I could have a target list of commercial and defense positioning buyers, enrichment on them and a working sequence ready so your AE starts with pipeline instead of a blank CRM.
