@@ -2210,3 +2210,13 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Locus Lock provides next-generation GPS solutions to businesses all around the world.
 - **Why now** They closed a venture round in September 2026 and just posted a Technical Account Executive today, which looks like the first GTM hire on a 1-10 person team that has grown 80% year over year, so there is funding and urgency but nothing for that AE to plug into.
 - **Opener sent** Hi Hailey, saw the Technical Account Executive opening at Locus Lock go up today. I build outbound infrastructure for teams making their first GTM hire, and in about a week I could have a target list of commercial and defense positioning buyers, enrichment on them and a working sequence ready so your AE starts with pipeline instead of a blank CRM.
+
+## 2026-12-25
+
+### CERPRO — Account Executive (m/w/d)
+- **Score** 15 · pre seed stage · 11-50 employees · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 1d ago
+- **Site** https://cerpro.io · **Posting** https://jobs.techstars.com/companies/cerpro/jobs/104017324-account-executive-m-w-d
+- **Contacted** Frederik Frei, Co-Founder — https://linkedin.com/in/frederik-frei-87050119a
+- **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
+- **Why now** Frederik's team (now branded Drevise) went from a Techstars 2023 cohort to 460% headcount growth and is opening what looks like its first AE seat, so whoever starts will land with no pipeline, no enrichment and no sequences to inherit.
+- **Opener sent** Hi Frederik, saw CERPRO is hiring its first Account Executive in Berlin. I build the outbound setup before the AE starts, usually in about a week: a list of DACH manufacturing accounts scored on fit, enriched contact data for quality and engineering leads, and sequences wired to your inbox so day one is calls instead of spreadsheet building.
