@@ -2220,3 +2220,30 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
 - **Why now** Frederik's team (now branded Drevise) went from a Techstars 2023 cohort to 460% headcount growth and is opening what looks like its first AE seat, so whoever starts will land with no pipeline, no enrichment and no sequences to inherit.
 - **Opener sent** Hi Frederik, saw CERPRO is hiring its first Account Executive in Berlin. I build the outbound setup before the AE starts, usually in about a week: a list of DACH manufacturing accounts scored on fit, enriched contact data for quality and engineering leads, and sequences wired to your inbox so day one is calls instead of spreadsheet building.
+
+## 2026-12-26
+
+### Valene Health — Sales Manager / Account Executive - Healthcare AI Automation
+- **Score** 15 · pre seed stage · 1-10 employees · mid-level GTM hire · Techstars 2025 — recent cohort · posted 0d ago
+- **Site** https://valenehealth.com · **Posting** https://jobs.techstars.com/companies/valene-health/jobs/104084484-sales-manager-account-executive-healthcare-ai-automation
+- **Contacted** Panagiotis Kakatsos MD, CEO | Co-Founder (TechStars W'25) — https://linkedin.com/in/panagiotis-kakatsos-md-b2592b191
+- **What they do** Valene Health is an AI-native operating system that automates clinical and financial workflow for health systems and payers, combining advanced medication intelligence, patient risk screening, and upstream revenue cycle management.
+- **Why now** Techstars W'25 company with $1M raised and under ten people just posted its first Sales Manager / AE role for selling AI automation into health systems and payers, so there is budget and no pipeline system for that hire to walk into.
+- **Opener sent** Hi Panagiotis, saw Valene is hiring a Sales Manager / AE for the healthcare AI automation side. Before that person starts I could build the outbound layer they would otherwise spend their first quarter on: a target list of health systems and payers, enrichment, and sequences live in about a week.
+
+### Oper Credits — AI-Native Senior Account Executive - DACH
+- **Score** 13 · series a stage · 11-50 employees · only GTM role open — likely their first · posted 0d ago
+- **Site** https://opercredits.com · **Posting** https://jobs.techstars.com/companies/oper-credits-2/jobs/104095211-ai-native-senior-account-executive-dach
+- **Contacted** Geert Van Kerckhoven, CEO & Co-Founder — https://linkedin.com/in/geertvankerckhoven
+- **Contacted** Christine Hick, Head of Growth — https://linkedin.com/in/christinehick
+- **What they do** Oper creates world-class digital mortgage experiences.
+- **Why now** Oper is at Series A working with over 20 lenders in six countries and has just one GTM role open, an AI-native Senior AE for DACH, which means a new market with no existing outbound motion behind it.
+- **Opener sent** Hi Geert, noticed the AI-native Senior AE opening for DACH, which reads like a new market push rather than more of the same territory. In about a week I can hand that AE a working DACH lender list with signal tracking and sequences already running, so they start with conversations instead of a blank CRM.
+
+### Valene Health — Business Development Representative - Healthcare AI Automation
+- **Score** 13 · pre seed stage · 1-10 employees · Techstars 2025 — recent cohort · posted 0d ago
+- **Site** https://valenehealth.com · **Posting** https://jobs.techstars.com/companies/valene-health/jobs/104084485-business-development-representative-healthcare-ai-automation
+- **Contacted** Panagiotis Kakatsos MD, CEO | Co-Founder (TechStars W'25) — https://linkedin.com/in/panagiotis-kakatsos-md-b2592b191
+- **What they do** Valene Health is an AI-native operating system that automates clinical and financial workflow for health systems and payers, combining advanced medication intelligence, patient risk screening, and upstream revenue cycle management.
+- **Why now** Same week as the AE post, Valene is also hiring a BDR, which means they are building a two-person outbound motion at pre-seed with $1M raised and nothing for either hire to inherit.
+- **Opener sent** Hi Panagiotis, I noticed Valene is hiring both an AE and a BDR for the healthcare AI automation push. A BDR without a prospect list and enrichment burns weeks on research, so I build that piece in about a week: payer and health system targeting, contact data, and the sequences they send from day one.
