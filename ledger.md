@@ -2247,3 +2247,37 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Valene Health is an AI-native operating system that automates clinical and financial workflow for health systems and payers, combining advanced medication intelligence, patient risk screening, and upstream revenue cycle management.
 - **Why now** Same week as the AE post, Valene is also hiring a BDR, which means they are building a two-person outbound motion at pre-seed with $1M raised and nothing for either hire to inherit.
 - **Opener sent** Hi Panagiotis, I noticed Valene is hiring both an AE and a BDR for the healthcare AI automation push. A BDR without a prospect list and enrichment burns weeks on research, so I build that piece in about a week: payer and health system targeting, contact data, and the sequences they send from day one.
+
+## 2026-12-27
+
+### CERPRO — Head of Sales (m/w/d)
+- **Score** 17 · pre seed stage · 11-50 employees · GTM leadership hire — owns the budget · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://cerpro.io · **Posting** https://jobs.techstars.com/companies/cerpro/jobs/104125079-head-of-sales-m-w-d
+- **Contacted** Frederik Frei, Co-Founder — https://linkedin.com/in/frederik-frei-87050119a
+- **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
+- **Why now** CERPRO (now operating as Drevise) is hiring its Head of Sales today while the team has grown 160% YoY, so a first GTM leader is about to land with no pipeline system to inherit in a niche DACH manufacturing market that has to be built list by list.
+- **Opener sent** Hi Frederik, saw CERPRO just posted the Head of Sales role. Before that person starts, I could spend a week building the target list of DACH machine shops and manufacturers plus the enrichment and outbound sequences around drawings and FAI/EMPB pain, so they walk into live pipeline instead of a blank CRM.
+
+### CERPRO — Business Development Representative (m/w/d)
+- **Score** 12 · pre seed stage · 11-50 employees · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://cerpro.io · **Posting** https://jobs.techstars.com/companies/cerpro/jobs/104125080-business-development-representative-m-w-d
+- **Contacted** Frederik Frei, Co-Founder — https://linkedin.com/in/frederik-frei-87050119a
+- **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
+- **Why now** The BDR opening posted the same day as the Head of Sales role means CERPRO is standing up an outbound motion from zero, and a BDR with no signal system or enrichment pipeline will burn their first month on list building.
+- **Opener sent** Hi Frederik, noticed CERPRO is hiring a BDR alongside the sales lead. In about a week I can set up the account sourcing, enrichment and sequencing behind that seat so your new BDR spends day one talking to quality and engineering leads rather than copying companies into a spreadsheet.
+
+### FINDS — Account Executive — Mid-Market
+- **Score** 9 · pre seed stage · 11-50 employees · posted 0d ago
+- **Site** https://finds-upcycling.com · **Posting** https://jobs.techstars.com/companies/finds/jobs/104106201-account-executive-mid-market
+- **Contacted** Andrea Herget, COO & Co-Founder — https://linkedin.com/in/andrea-herget
+- **What they do** The Retouch is a publisher of circular solutions for the fashion and textile industry.
+- **Why now** FINDS is posting a mid-market AE today at pre-seed with a 30% team increase, which means a quota carrier arriving into a fashion and textile buyer market that nobody has mapped or sequenced yet.
+- **Opener sent** Hi Andrea, saw FINDS is hiring a Mid-Market Account Executive. I build outbound setups for early teams in about a week, so I could hand your AE a sourced list of fashion and textile brands with the circularity signals that matter, enriched contacts and sequences ready to run on day one.
+
+### FINDS — Senior Enterprise Account Executive
+- **Score** 9 · pre seed stage · 11-50 employees · posted 0d ago
+- **Site** https://finds-upcycling.com · **Posting** https://jobs.techstars.com/companies/finds/jobs/104106200-senior-enterprise-account-executive
+- **Contacted** Andrea Herget, COO & Co-Founder — https://linkedin.com/in/andrea-herget
+- **What they do** The Retouch is a publisher of circular solutions for the fashion and textile industry.
+- **Why now** FINDS is hiring a Senior Enterprise AE on the same day as a mid-market AE, so two very different motions need separate target lists, signals and sequences built before either rep ramps.
+- **Opener sent** Hi Andrea, I noticed FINDS opened both a Senior Enterprise AE and a mid-market AE role. Happy to spend a week setting up the account research and outbound pipeline for the enterprise side so the two motions do not end up chasing the same fashion and textile accounts with the same message.
