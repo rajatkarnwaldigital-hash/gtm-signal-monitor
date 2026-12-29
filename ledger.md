@@ -2281,3 +2281,13 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** The Retouch is a publisher of circular solutions for the fashion and textile industry.
 - **Why now** FINDS is hiring a Senior Enterprise AE on the same day as a mid-market AE, so two very different motions need separate target lists, signals and sequences built before either rep ramps.
 - **Opener sent** Hi Andrea, I noticed FINDS opened both a Senior Enterprise AE and a mid-market AE role. Happy to spend a week setting up the account research and outbound pipeline for the enterprise side so the two motions do not end up chasing the same fashion and textile accounts with the same message.
+
+## 2026-12-29
+
+### CERPRO — Senior Account Executive (m/w/d)
+- **Score** 15 · pre seed stage · 11-50 employees · only GTM role open — likely their first · Techstars 2023 — recent cohort · posted 0d ago
+- **Site** https://cerpro.io · **Posting** https://jobs.techstars.com/companies/cerpro/jobs/104203275-senior-account-executive-m-w-d
+- **Contacted** Frederik Frei, Co-Founder — https://linkedin.com/in/frederik-frei-87050119a
+- **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
+- **Why now** The Senior AE listing went up today and it is their only GTM role, so Frederik is about to drop a first seller into a company that has been engineering-led since the 2023 Techstars cohort, with headcount up 160% YoY and no outbound system built yet.
+- **Opener sent** Hi Frederik, saw the Senior Account Executive role at CERPRO went live today and it looks like the first dedicated sales hire. I build outbound setups for teams in exactly that spot, usually in about a week, so the AE walks into a working pipeline of DACH manufacturing accounts instead of a blank CRM. Worth a short chat before they start?
