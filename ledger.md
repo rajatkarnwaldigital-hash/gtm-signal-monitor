@@ -2291,3 +2291,29 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** CERPRO helps reimagining the future of production using artificial intelligence, and cloud computing technologies.
 - **Why now** The Senior AE listing went up today and it is their only GTM role, so Frederik is about to drop a first seller into a company that has been engineering-led since the 2023 Techstars cohort, with headcount up 160% YoY and no outbound system built yet.
 - **Opener sent** Hi Frederik, saw the Senior Account Executive role at CERPRO went live today and it looks like the first dedicated sales hire. I build outbound setups for teams in exactly that spot, usually in about a week, so the AE walks into a working pipeline of DACH manufacturing accounts instead of a blank CRM. Worth a short chat before they start?
+
+## 2026-12-30
+
+### OneInbox.ai — Head of Sales, Japan
+- **Score** 18 · pre seed stage · 1-10 employees · GTM leadership hire — owns the budget · Techstars 2025 — recent cohort · posted 0d ago
+- **Site** https://oneinbox.ai · **Posting** https://jobs.techstars.com/companies/oneinbox-ai/jobs/104287699-head-of-sales-japan
+- **Contacted** Abhishek Gupta, Founder & CEO — https://linkedin.com/in/abhishekguptaofficial
+- **What they do** Voice AI Agent for Sales and Customer Support
+- **Why now** Abhishek posted a Head of Sales role for Japan today while the whole company is still under 10 people, so the first GTM leader will land with no pipeline system to inherit and Abhishek himself says he is growing 10X YoY out of a Techstars '25 cohort.
+- **Opener sent** Abhi, saw the Head of Sales Japan role went up today. Before that person starts, I can spend a week building the outbound layer they would otherwise spend their first quarter on: contact center and CCaaS target lists, enrichment, and sequences wired to your calendar, so they walk into live conversations instead of a blank CRM.
+
+### OneInbox.ai — Partner Sales Manager, Japan
+- **Score** 15 · pre seed stage · 1-10 employees · mid-level GTM hire · Techstars 2025 — recent cohort · posted 0d ago
+- **Site** https://oneinbox.ai · **Posting** https://jobs.techstars.com/companies/oneinbox-ai/jobs/104287715-partner-sales-manager-japan
+- **Contacted** Abhishek Gupta, Founder & CEO — https://linkedin.com/in/abhishekguptaofficial
+- **What they do** Voice AI Agent for Sales and Customer Support
+- **Why now** The Partner Sales Manager opening posted today sits alongside two other Japan GTM roles, which means Abhishek is building a channel motion and a direct motion at once with a team of under ten and no shared signal or enrichment layer behind either.
+- **Opener sent** Abhi, noticed you are hiring a Partner Sales Manager in Japan alongside the other GTM roles. I build partner and reseller sourcing systems in about a week, so your new hire has a scored list of Japanese BPOs and CCaaS resellers with contacts enriched and first touches already running rather than starting from a spreadsheet.
+
+### OneInbox.ai — Enterprise Account Executive, Japan
+- **Score** 13 · pre seed stage · 1-10 employees · Techstars 2025 — recent cohort · posted 0d ago
+- **Site** https://oneinbox.ai · **Posting** https://jobs.techstars.com/companies/oneinbox-ai/jobs/104287710-enterprise-account-executive-japan
+- **Contacted** Abhishek Gupta, Founder & CEO — https://linkedin.com/in/abhishekguptaofficial
+- **What they do** Voice AI Agent for Sales and Customer Support
+- **Why now** Three Japan GTM roles went live today at a pre-seed company of under ten people, and an Enterprise AE joining that setup will have no account research or outbound infrastructure, despite Abhishek describing 10X YoY growth that the hire is presumably expected to keep up.
+- **Opener sent** Abhi, you posted an Enterprise AE role for Japan today. Give me a week and your AE starts with an enterprise account list built from contact center hiring and tech signals, decision makers enriched, and outbound sequences already producing meetings on day one.
