@@ -2317,3 +2317,22 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Voice AI Agent for Sales and Customer Support
 - **Why now** Three Japan GTM roles went live today at a pre-seed company of under ten people, and an Enterprise AE joining that setup will have no account research or outbound infrastructure, despite Abhishek describing 10X YoY growth that the hire is presumably expected to keep up.
 - **Opener sent** Abhi, you posted an Enterprise AE role for Japan today. Give me a week and your AE starts with an enterprise account list built from contact center hiring and tech signals, decision makers enriched, and outbound sequences already producing meetings on day one.
+
+## 2026-12-31
+
+### Quashed — Senior Performance Marketing Manager (Full-time | Hybrid | Auckland, North Shore)
+- **Score** 17 · seed stage · 1-10 employees · mid-level GTM hire · only GTM role open — likely their first · posted 0d ago
+- **Site** http://quashed.co.nz · **Posting** https://quashed.co.nz/careers#senior-performance-marketing-manager-full-time-hybrid-auckla-d0e1234a
+- **Contacted** Justin Lim, Co-founder & CEO — https://linkedin.com/in/justinmwlim
+- **What they do** Quashed provides agencies, brokerages, and other insurance-related activities in the industry.
+- **Why now** Justin says over 70,000 consumers have signed up to track and compare insurance on Quashed, and today they posted their only GTM role, a Senior Performance Marketing Manager, so there is spend and intent but no outbound infrastructure for insurers or brokerages waiting for that hire.
+- **Opener sent** Hi Justin, saw the Senior Performance Marketing Manager role went up today and noticed it is the only GTM hire open at Quashed right now. With 70,000+ consumers signed up on the consumer side, I could spend a week building the insurer and brokerage side of it: a signal list, enrichment, and a sequenced outbound motion that whoever you hire walks into instead of building from zero.
+
+### Hrmony — Sales Manager (m/w/d) - mid-level - Vollzeit, deutschlandweit im Home Office
+- **Score** 10 · series unknown stage · 11-50 employees · mid-level GTM hire · only GTM role open — likely their first · Techstars 2015 — old cohort · posted 1d ago
+- **Site** https://hrmony.de · **Posting** https://jobs.techstars.com/companies/hrmony-2/jobs/104343206-sales-manager-m-w-d-mid-level-vollzeit-deutschlandweit-im-home-office
+- **Contacted** Jan Christian Saupe, CEO | Co-Founder — https://linkedin.com/in/jansaupe
+- **Contacted** Kay Müller, Senior Business Development Manager — https://linkedin.com/in/kaym%C3%BCller
+- **What they do** Tax-free digital meal vouchers for employees, without any kind of acceptance points or limitations.
+- **Why now** Jan says over 650 companies already use Hrmony's benefits platform, yet the Sales Manager posted yesterday looks like their first dedicated sales hire, so there is a proven motion with no system behind it.
+- **Opener sent** Hallo Jan, I noticed the Sales Manager role you posted yesterday for a fully remote hire across Germany. You already have 650+ companies using Hrmony, so in about a week I could turn what is working into a repeatable pipeline for that person: hiring and headcount signals on German employers, enriched contact data, and sequences ready on day one rather than month three.
