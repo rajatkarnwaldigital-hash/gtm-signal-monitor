@@ -2336,3 +2336,14 @@ FlapKap assesses businesses across multiple platforms, including e-commerce, adv
 - **What they do** Tax-free digital meal vouchers for employees, without any kind of acceptance points or limitations.
 - **Why now** Jan says over 650 companies already use Hrmony's benefits platform, yet the Sales Manager posted yesterday looks like their first dedicated sales hire, so there is a proven motion with no system behind it.
 - **Opener sent** Hallo Jan, I noticed the Sales Manager role you posted yesterday for a fully remote hire across Germany. You already have 650+ companies using Hrmony, so in about a week I could turn what is working into a repeatable pipeline for that person: hiring and headcount signals on German employers, enriched contact data, and sequences ready on day one rather than month three.
+
+## 2027-01-01
+
+### Seasats — Director of Business Development, Special Operations
+- **Score** 15 · series a stage · 51-200 employees · GTM leadership hire — owns the budget · only GTM role open — likely their first · posted 0d ago
+- **Site** https://seasats.com · **Posting** https://jobs.techstars.com/companies/seasats/jobs/104443546-director-of-business-development-special-operations
+- **Contacted** Mike Flanigan, Co-Founder & CEO — https://linkedin.com/in/mikeflan
+- **Contacted** Andrew Burcham, Chief Revenue Officer — https://linkedin.com/in/andrewburcham-sb
+- **What they do** Long range, zero emissions, autonomous ocean vehicles for commercial surveys, climate science, and national security.
+- **Why now** Seasats just posted a Director of Business Development for Special Operations today, their only open GTM role, on the back of $80.6M raised and headcount up about 70% year over year, so a defense BD leader is about to land with no outbound system waiting for them.
+- **Opener sent** Hi Mike, saw the Director of BD for Special Operations go up at Seasats today. I build outbound and signal infrastructure in about a week, so whoever you hire walks into a working target list and sequences for defense and national security buyers instead of building all of that from scratch in month one.
